@@ -3,10 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="QA Lead with 12+ years driving quality transformation. Playwright expert specialising in test automation and AI integration." />
+  <meta name="description" content="Hands-on QA Lead bringing AI into quality engineering. 13+ years' experience leading a distributed team of 10, using AI agents across development and testing, and defining how AI-powered features are tested and released." />
   <meta name="author" content="Praveen Varghese" />
-  <title>Praveen Varghese — QA Lead | Test Automation & AI Integration</title>
-  <link rel="icon" href="favicon.png" type="image/png" />
+  <title>Praveen Varghese – QA Lead CV</title>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
   <style>
     :root {
@@ -37,6 +36,8 @@
       line-height: 1.65;
       font-size: 15px;
     }
+
+    .print-only { display: none; }
 
     /* TOPBAR */
     .topbar {
@@ -71,18 +72,7 @@
     .container { max-width: 860px; margin: 0 auto; padding: 0 32px; }
 
     /* HERO */
-    .hero { padding: 72px 0 60px; }
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: var(--accent-light); color: var(--accent);
-      border: 1px solid var(--accent-mid);
-      padding: 4px 12px; border-radius: 100px;
-      font-size: 12px; font-weight: 500; margin-bottom: 20px;
-    }
-    .hero-badge::before {
-      content: ''; width: 6px; height: 6px;
-      border-radius: 50%; background: var(--accent);
-    }
+    .hero { padding: 44px 0 32px; }
     .hero h1 {
       font-family: 'DM Serif Display', serif;
       font-size: clamp(38px, 5vw, 54px);
@@ -91,16 +81,17 @@
     }
     .hero-title {
       font-size: 15px; font-weight: 500; color: var(--accent);
-      margin-bottom: 22px; letter-spacing: 0.2px;
+      margin-bottom: 14px; letter-spacing: 0.2px;
     }
     .hero-desc {
       font-size: 15px; color: var(--text-mid);
-      line-height: 1.78; max-width: 560px;
+      line-height: 1.65; max-width: 640px;
     }
+
     /* SECTION */
-    .section { padding: 56px 0; border-top: 1px solid var(--border); }
+    .section { padding: 32px 0; border-top: 1px solid var(--border); }
     .section-header {
-      display: flex; align-items: baseline; gap: 14px; margin-bottom: 32px;
+      display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px;
     }
     .section-label {
       font-family: 'DM Serif Display', serif;
@@ -110,10 +101,10 @@
     .section-line { flex: 1; height: 1px; background: var(--border); }
 
     /* HIGHLIGHTS */
-    .highlights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .highlights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .highlight-card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius-sm); padding: 18px 20px;
+      border-radius: var(--radius-sm); padding: 14px 16px;
       box-shadow: var(--shadow-sm);
       display: flex; gap: 14px; align-items: flex-start;
       transition: box-shadow 0.2s, transform 0.2s;
@@ -130,12 +121,12 @@
     /* EXPERIENCE */
     .exp-card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 32px;
-      box-shadow: var(--shadow-sm); margin-bottom: 20px;
+      border-radius: var(--radius); padding: 24px 26px;
+      box-shadow: var(--shadow-sm); margin-bottom: 14px;
     }
     .exp-header {
       display: flex; justify-content: space-between; align-items: flex-start;
-      margin-bottom: 6px; flex-wrap: wrap; gap: 8px;
+      margin-bottom: 10px; flex-wrap: wrap; gap: 8px;
     }
     .exp-company {
       font-family: 'DM Serif Display', serif;
@@ -148,18 +139,26 @@
       font-size: 12px; font-weight: 500;
     }
     .exp-role { font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 4px; }
-    .exp-context { font-size: 13px; color: var(--text-muted); font-style: italic; margin-bottom: 24px; }
-    .exp-subsection { margin-bottom: 22px; }
+    .exp-roles { display: flex; flex-direction: column; gap: 3px; margin-bottom: 8px; }
+    .exp-role-row {
+      display: flex; justify-content: space-between; gap: 12px;
+      font-size: 14px; color: var(--text-mid);
+    }
+    .exp-role-row .role-name { font-weight: 600; }
+    .exp-role-row.current .role-name { color: var(--accent); }
+    .exp-role-row .role-years { color: var(--text-muted); font-size: 13px; white-space: nowrap; }
+    .exp-context { font-size: 13px; color: var(--text-muted); font-style: italic; margin-bottom: 16px; }
+    .exp-subsection { margin-bottom: 16px; }
     .exp-subsection:last-child { margin-bottom: 0; }
     .exp-subtitle {
       font-size: 11px; font-weight: 600; text-transform: uppercase;
-      letter-spacing: 1px; color: var(--text-muted); margin-bottom: 12px;
+      letter-spacing: 1px; color: var(--text-muted); margin-bottom: 8px;
       display: flex; align-items: center; gap: 8px;
     }
     .exp-subtitle::after { content: ''; flex: 1; height: 1px; background: var(--border); }
-    .exp-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+    .exp-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
     .exp-list li {
-      font-size: 14px; color: var(--text-mid); line-height: 1.65;
+      font-size: 14px; color: var(--text-mid); line-height: 1.55;
       padding-left: 16px; position: relative;
     }
     .exp-list li::before {
@@ -169,10 +168,10 @@
     .exp-list li strong { color: var(--navy); font-weight: 600; }
 
     /* SKILLS */
-    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
     .skill-card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius-sm); padding: 20px;
+      border-radius: var(--radius-sm); padding: 16px;
       box-shadow: var(--shadow-sm); transition: box-shadow 0.2s;
     }
     .skill-card:hover { box-shadow: var(--shadow-md); }
@@ -194,7 +193,7 @@
     /* EXPLORING */
     .exploring-card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius-sm); padding: 24px 28px;
+      border-radius: var(--radius-sm); padding: 16px 20px;
       box-shadow: var(--shadow-sm);
       display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
     }
@@ -204,10 +203,11 @@
       font-size: 13px; font-weight: 500;
     }
 
-    /* EDUCATION */
+    /* CERTIFICATIONS & EDUCATION */
+    .cert-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .edu-card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius-sm); padding: 20px 24px;
+      border-radius: var(--radius-sm); padding: 14px 18px;
       box-shadow: var(--shadow-sm);
       display: flex; justify-content: space-between; align-items: center;
       flex-wrap: wrap; gap: 12px;
@@ -221,10 +221,10 @@
     }
 
     /* CONTACT */
-    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .contact-card {
       background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius-sm); padding: 18px 20px; box-shadow: var(--shadow-sm);
+      border-radius: var(--radius-sm); padding: 12px 16px; box-shadow: var(--shadow-sm);
     }
     .contact-label {
       font-size: 11px; font-weight: 600; text-transform: uppercase;
@@ -240,23 +240,34 @@
       text-align: center; font-size: 12px; color: var(--text-muted);
     }
 
-    /* PRINT */
+    /* PRINT — single column so applicant tracking systems parse the PDF in reading order */
     @media print {
-      @page { size: 8.5in 11in; margin: 0.6in; }
-      .topbar { display: none !important; }
+      @page { size: A4; margin: 15mm; }
+      .topbar, footer { display: none !important; }
+      .print-only { display: block; }
       body { background: #fff !important; font-size: 10pt !important; }
-      .hero { padding: 20pt 0 16pt; }
+      .container { padding: 0 !important; max-width: none !important; }
+      .hero { padding: 0 0 12pt; }
       .hero h1 { font-size: 22pt !important; }
-      .hero-stats { margin-top: 16pt; padding-top: 12pt; }
-      .section { padding: 14pt 0; }
-      .exp-card, .highlight-card, .skill-card, .edu-card, .contact-card {
-        box-shadow: none !important; border: 1px solid #ddd !important; background: #fff !important;
+      .hero-desc { max-width: none; }
+      .summary-label {
+        font-size: 9pt; font-weight: 600; text-transform: uppercase;
+        letter-spacing: 1px; color: #333; margin-bottom: 4pt;
       }
+      .section { padding: 12pt 0; }
+      .section-header { margin-bottom: 10pt; }
+      .highlights-grid, .skills-grid, .contact-grid, .cert-list {
+        grid-template-columns: 1fr !important; gap: 6pt !important;
+      }
+      .highlight-card.full, .skill-card.wide { grid-column: auto !important; }
+      .exp-card, .highlight-card, .skill-card, .edu-card, .contact-card, .exploring-card {
+        box-shadow: none !important; border: 1px solid #ddd !important; background: #fff !important;
+        padding: 8pt 10pt !important; break-inside: avoid;
+      }
+      .exp-card { break-inside: auto; }
       .highlight-card:hover, .skill-card:hover { transform: none !important; }
-      .exploring-card { background: #fff !important; border: 1px solid #ddd !important; }
-      .exploring-tag { color: var(--accent) !important; border-color: var(--accent-mid) !important; background: #eee !important; }
+      .exploring-tag, .skill-tag.primary { background: #f2f2f2 !important; color: #222 !important; border-color: #ccc !important; }
       .exp-period, .edu-year { background: #eee !important; color: #333 !important; border-color: #ccc !important; }
-      .hero-badge { background: #eee !important; color: #333 !important; border-color: #ccc !important; }
       a { color: #000 !important; }
     }
 
@@ -265,17 +276,54 @@
       .topbar { padding: 0 20px; }
       .topbar-links { display: none; }
       .container { padding: 0 20px; }
-      .hero { padding: 48px 0 36px; }
-      .hero-stats { gap: 20px; }
+      .hero { padding: 32px 0 24px; }
       .highlights-grid { grid-template-columns: 1fr; }
       .highlight-card.full { grid-column: span 1; }
       .skills-grid { grid-template-columns: 1fr 1fr; }
       .skill-card.wide { grid-column: span 2; }
-      .contact-grid { grid-template-columns: 1fr; }
+      .contact-grid, .cert-list { grid-template-columns: 1fr; }
+      .exp-card { padding: 24px 20px; }
     }
     @media (max-width: 480px) {
       .skills-grid { grid-template-columns: 1fr; }
       .skill-card.wide { grid-column: span 1; }
+      .exp-role-row { flex-direction: column; gap: 0; }
+    }
+
+    /* PRINT — plain, linear text for applicant tracking systems */
+    @media print {
+      .hero h1, .section-label, .exp-company { letter-spacing: 0 !important; }
+      .print-contact span { white-space: nowrap; }
+      .print-contact { font-size: 9.5pt; color: #222; line-height: 1.5; margin: -4pt 0 10pt; }
+      #contact { display: none !important; }
+      .section { padding: 8pt 0 !important; }
+      .section-header { margin-bottom: 6pt !important; }
+      .section-label { font-size: 13pt !important; }
+      .highlights-grid, .skills-grid, .cert-list { gap: 3pt !important; }
+      .exp-card, .highlight-card, .skill-card, .edu-card, .exploring-card {
+        border: none !important; padding: 0 !important; border-radius: 0 !important; display: block !important;
+      }
+      .exp-card { margin-bottom: 8pt !important; }
+      .highlight-dot { display: none !important; }
+      .highlight-text::before { content: "• "; color: #555; }
+      .exp-list { gap: 3pt !important; }
+      .exp-list li { position: static !important; padding-left: 0 !important; }
+      .exp-list li::before {
+        content: "• " !important; position: static !important; display: inline !important;
+        width: auto !important; height: auto !important; background: none !important; color: #555;
+      }
+      .exp-subtitle { margin-bottom: 3pt !important; }
+      .exp-subtitle::after { display: none !important; }
+      .skill-title { margin-bottom: 2pt !important; }
+      .skill-tags { display: block !important; }
+      .skill-tag, .exploring-tag {
+        display: inline !important; border: none !important; background: none !important;
+        padding: 0 !important; font-size: 9.5pt !important; color: #222 !important;
+      }
+      .skill-tag:not(:last-child)::after, .exploring-tag:not(:last-child)::after { content: ", "; }
+      .edu-card { display: flex !important; }
+      .edu-year { border: none !important; background: none !important; padding: 0 !important; }
+      .exp-period { border: none !important; background: none !important; padding: 0 !important; }
     }
   </style>
 </head>
@@ -298,13 +346,17 @@
 
     <section class="hero">
       <h1>Praveen Varghese</h1>
-      <div class="hero-title">QA Lead &nbsp;·&nbsp; Test Automation & AI Integration &nbsp;·&nbsp; Playwright Expert</div>
+      <div class="hero-title">Hands-on QA Lead &nbsp;·&nbsp; Test Automation &nbsp;·&nbsp; AI-Driven Quality Engineering</div>
+      <div class="print-contact print-only">
+        <span>praveenvarghese.22@gmail.com</span> &nbsp;·&nbsp; <span>+48 573 341 550</span> &nbsp;·&nbsp; <span>Krakow, Poland</span><br />
+        <span>linkedin.com/in/praveen-varghese-54518945</span> &nbsp;·&nbsp; <span>github.com/praveenvarghese</span><br />
+        Authorised to work in Poland · No sponsorship required
+      </div>
+      <div class="summary-label print-only">Professional Summary</div>
       <p class="hero-desc">
-        QA Lead with 12+ years driving quality transformation across distributed teams. I combine
-        Playwright automation expertise with modern AI workflows — including multi-agent approaches
-        and tools like Claude Code — to build faster, more reliable QA systems. Led a team of 10
-        across Europe and India, reduced testing effort by 70%, and cut production defects by 30%.
-        I focus on evolving teams from reactive test execution to proactive, scalable quality engineering.
+        Hands-on QA Lead bringing AI into quality engineering. With 13+ years' experience, I lead
+        a distributed team of 10, use AI agents across development and testing, and define how
+        AI-powered features are tested and released.
       </p>
     </section>
 
@@ -316,31 +368,35 @@
       <div class="highlights-grid">
         <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text"><strong>Led cross-functional QA team of 10</strong> across Europe and India, driving quality engineering transformation over 8+ years</div>
+          <div class="highlight-text"><strong>Built an end-to-end AI-assisted delivery workflow with Claude Code</strong> — test scenarios before development, feature development, automated tests, code review, merge requests and documentation, with human approval at every step</div>
         </div>
         <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text"><strong>30% drop in production defects</strong> through Shift-Left Testing strategy and quality process ownership</div>
+          <div class="highlight-text"><strong>QA lead for AI-powered product features</strong>, defining how large language model (LLM) driven functionality is tested and released</div>
         </div>
         <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text"><strong>Architected complete test automation frameworks from scratch</strong> using Playwright and JavaScript — CI/CD integration, reporting, and Page Object Model patterns</div>
+          <div class="highlight-text"><strong>Leading a QA team of 10</strong> across Europe and India — hiring, coaching and owning the quality strategy</div>
         </div>
         <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text"><strong>Migrated entire test suite</strong> from WebdriverIO to Playwright, improving reliability and maintainability</div>
+          <div class="highlight-text"><strong>30% fewer production defects</strong> by making Shift-Left Testing part of the definition of done</div>
         </div>
         <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text"><strong>70% reduction in testing effort</strong> through intelligent Playwright automation across the full QA lifecycle</div>
+          <div class="highlight-text"><strong>70% less testing effort</strong> through scalable Playwright automation</div>
         </div>
         <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text"><strong>Designed and built an AI-augmented test generation system</strong> used across teams, using AutoGen, LangGraph, and MCP browser integration</div>
+          <div class="highlight-text"><strong>Led migration of a 2,400+ test end-to-end suite</strong> to Playwright, on a framework I architected from scratch</div>
         </div>
-        <div class="highlight-card full">
+        <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text"><strong>Actively applying Claude Code and spec-driven development</strong> practices to improve QA workflows and development speed</div>
+          <div class="highlight-text"><strong>Built AI test-generation tooling</strong> (LangGraph, MCP, LLM agents) that turns test cases into Playwright tests</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-dot"></div>
+          <div class="highlight-text"><strong>Driving AI adoption</strong> by training teams in AI-assisted testing and development</div>
         </div>
       </div>
     </section>
@@ -356,34 +412,40 @@
           <div class="exp-company">Devon Software Services / AIMMS</div>
           <div class="exp-period">2017 – Present</div>
         </div>
-        <div class="exp-role">Lead QA Engineer</div>
+        <div class="exp-roles">
+          <div class="exp-role-row current"><span class="role-name">Lead QA Engineer</span><span class="role-years">2022 – Present</span></div>
+          <div class="exp-role-row"><span class="role-name">Senior QA Engineer</span><span class="role-years">2019 – 2022</span></div>
+          <div class="exp-role-row"><span class="role-name">QA Engineer</span><span class="role-years">2017 – 2019</span></div>
+        </div>
         <div class="exp-context">AIMMS provides optimization and analytics software for supply chain and business planning</div>
 
         <div class="exp-subsection">
           <div class="exp-subtitle">QA Leadership &amp; Strategy</div>
           <ul class="exp-list">
-            <li><strong>Led and mentored a distributed QA team of 10</strong> across Europe and India, owning the full quality engineering strategy</li>
-            <li><strong>Implemented Shift-Left Testing</strong> across the development lifecycle, achieving <strong>30% reduction in production defects</strong></li>
-            <li><strong>Drove QA transformation</strong> from manual-heavy processes to a fully automated, CI/CD-integrated quality pipeline</li>
+            <li><strong>Lead a distributed Quality Assurance (QA) team of 10</strong> across Europe and India — hiring, onboarding, coaching and career development</li>
+            <li><strong>Partner with product owners, developers and management</strong> on test strategy, release readiness and quality risks, and act as Scrum Master for the team</li>
+            <li><strong>Introduced Shift-Left Testing</strong> so test scenarios are agreed before development starts, <strong>reducing production defects by 30%</strong></li>
+            <li><strong>Train teams in AI-assisted development</strong> and test automation, and author internal guidance on AI adoption</li>
           </ul>
         </div>
 
         <div class="exp-subsection">
           <div class="exp-subtitle">Test Automation Architecture</div>
           <ul class="exp-list">
-            <li><strong>Architected complete Playwright/JavaScript test automation framework from scratch</strong> — including Page Object Model, custom reporting, and GitLab CI integration</li>
-            <li><strong>Led full migration from WebdriverIO to Playwright</strong>, improving test reliability and maintainability across the suite</li>
-            <li><strong>Built visual testing infrastructure</strong> using perceptual hashing and SSIM-based comparison, resolving cross-platform rendering failures between Windows and Linux CI environments</li>
-            <li><strong>Reduced testing effort by 70%</strong> through scalable automation across the full QA lifecycle</li>
+            <li><strong>Architected a Playwright/JavaScript framework from scratch</strong> — Page Object Model, custom reporting and CI/CD integration</li>
+            <li><strong>Led migration of the 2,400+ test end-to-end suite</strong> from WebdriverIO to Playwright, improving reliability and maintainability</li>
+            <li><strong>Built visual testing infrastructure</strong> (perceptual hashing, SSIM) to resolve cross-platform rendering differences</li>
+            <li><strong>Introduced data-driven flaky-test analysis</strong>, exposing failures masked by retries and restoring trust in CI</li>
+            <li><strong>Scaled automation across the QA lifecycle</strong>, reducing testing effort by 70%</li>
           </ul>
         </div>
 
         <div class="exp-subsection">
-          <div class="exp-subtitle">AI-Augmented Testing</div>
+          <div class="exp-subtitle">AI in Quality Engineering</div>
           <ul class="exp-list">
-            <li><strong>Designed and built an AI-augmented test generation system</strong> used across teams using AutoGen, LangGraph multi-agent workflows, and MCP browser integration</li>
-            <li><strong>Implemented AI-powered test search and discovery</strong> using Azure Cognitive Search, Vector Search, and Embeddings</li>
-            <li><strong>Actively applying Claude Code and spec-driven development</strong> workflows to accelerate QA delivery</li>
+            <li><strong>Designed an AI-assisted delivery workflow with Claude Code</strong> — AI agents draft test scenarios, contribute to development, and write and review tests, with human approval at every step</li>
+            <li><strong>QA lead for AI-powered product features</strong> — designing edge-case scenarios, validating large language model (LLM) behaviour end to end, and shaping AI assistant prototypes</li>
+            <li><strong>Built AI tooling for test generation and Selenium-to-Playwright migration</strong> using AutoGen, LangGraph, Model Context Protocol (MCP) and LLM agents</li>
           </ul>
         </div>
       </div>
@@ -410,65 +472,65 @@
       </div>
       <div class="skills-grid">
         <div class="skill-card">
-          <div class="skill-title">Primary Expertise</div>
+          <div class="skill-title">Leadership &amp; Process</div>
           <div class="skill-tags">
             <span class="skill-tag primary">QA Leadership</span>
-            <span class="skill-tag primary">Playwright</span>
-            <span class="skill-tag primary">JavaScript</span>
-            <span class="skill-tag">Node.js</span>
-            <span class="skill-tag">Page Object Model</span>
-            <span class="skill-tag">CI/CD Integration</span>
+            <span class="skill-tag primary">Test Strategy</span>
+            <span class="skill-tag">Hiring &amp; Coaching</span>
+            <span class="skill-tag">Stakeholder Management</span>
+            <span class="skill-tag">Shift-Left Testing</span>
+            <span class="skill-tag">Agile/Scrum</span>
+            <span class="skill-tag">Release Readiness</span>
           </div>
         </div>
         <div class="skill-card">
-          <div class="skill-title">Automation Frameworks</div>
+          <div class="skill-title">Testing &amp; Automation</div>
           <div class="skill-tags">
             <span class="skill-tag primary">Playwright</span>
             <span class="skill-tag">Selenium</span>
             <span class="skill-tag">WebdriverIO</span>
             <span class="skill-tag">Cypress</span>
             <span class="skill-tag">Appium</span>
+            <span class="skill-tag">Page Object Model</span>
+            <span class="skill-tag">Visual Testing</span>
+            <span class="skill-tag">API Testing</span>
+            <span class="skill-tag">Performance Testing (JMeter)</span>
+            <span class="skill-tag">BDD (Cucumber)</span>
+            <span class="skill-tag">Exploratory Testing</span>
+            <span class="skill-tag">ISTQB</span>
           </div>
         </div>
         <div class="skill-card">
-          <div class="skill-title">Languages</div>
+          <div class="skill-title">Languages &amp; DevOps</div>
           <div class="skill-tags">
             <span class="skill-tag primary">JavaScript</span>
             <span class="skill-tag primary">TypeScript</span>
             <span class="skill-tag">Java</span>
             <span class="skill-tag">Python</span>
-          </div>
-        </div>
-        <div class="skill-card wide">
-          <div class="skill-title">AI &amp; Innovation</div>
-          <div class="skill-tags">
-            <span class="skill-tag primary">Claude Code</span>
-            <span class="skill-tag primary">AutoGen</span>
-            <span class="skill-tag primary">LangGraph</span>
-            <span class="skill-tag primary">MCP</span>
-            <span class="skill-tag">Multi-Agent Systems</span>
-            <span class="skill-tag">Azure OpenAI</span>
-            <span class="skill-tag">Azure Cognitive Search</span>
-            <span class="skill-tag">Vector Search</span>
-            <span class="skill-tag">Embeddings</span>
-            <span class="skill-tag">Spec-Driven Development</span>
-          </div>
-        </div>
-        <div class="skill-card">
-          <div class="skill-title">CI/CD &amp; DevOps</div>
-          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
             <span class="skill-tag">GitLab CI</span>
             <span class="skill-tag">Jenkins</span>
             <span class="skill-tag">Docker</span>
             <span class="skill-tag">Git</span>
           </div>
         </div>
-        <div class="skill-card">
-          <div class="skill-title">Testing Tools</div>
+        <div class="skill-card wide">
+          <div class="skill-title">AI &amp; Innovation</div>
           <div class="skill-tags">
-            <span class="skill-tag">JMeter</span>
-            <span class="skill-tag">Cucumber/Gherkin</span>
-            <span class="skill-tag">BDD</span>
+            <span class="skill-tag primary">Claude Code</span>
+            <span class="skill-tag primary">AI Agents &amp; Skills</span>
+            <span class="skill-tag primary">Model Context Protocol (MCP)</span>
+            <span class="skill-tag primary">AI-Assisted Development</span>
+            <span class="skill-tag">LLM Feature Testing</span>
+            <span class="skill-tag">AutoGen</span>
+            <span class="skill-tag">LangGraph</span>
+            <span class="skill-tag">LangChain</span>
+            <span class="skill-tag">Claude API</span>
+            <span class="skill-tag">Azure OpenAI</span>
+            <span class="skill-tag">Azure Cognitive Search</span>
+            <span class="skill-tag">Vector Search</span>
+            <span class="skill-tag">Embeddings</span>
+            <span class="skill-tag">Spec-Driven Development</span>
           </div>
         </div>
       </div>
@@ -480,11 +542,21 @@
         <div class="section-line"></div>
       </div>
       <div class="exploring-card">
-        <span class="exploring-tag">Agentic QA workflows with Claude Code</span>
-        <span class="exploring-tag">Spec-driven test architecture</span>
-        <span class="exploring-tag">AI-native quality engineering</span>
-        <span class="exploring-tag">Multi-agent orchestration for autonomous testing</span>
-        <span class="exploring-tag">Vibe coding for rapid QA tooling</span>
+        <span class="exploring-tag">LLM evaluation &amp; scoring</span>
+        <span class="exploring-tag">Regression testing for AI outputs</span>
+        <span class="exploring-tag">AI agent reliability</span>
+        <span class="exploring-tag">Tool-use &amp; multi-step agent testing</span>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="section-header">
+        <div class="section-label">Certifications</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="cert-list">
+        <div class="edu-card"><div class="edu-degree">ISTQB Certified Tester</div></div>
+        <div class="edu-card"><div class="edu-degree">Professional Scrum Master (PSM)</div></div>
       </div>
     </section>
 
@@ -495,7 +567,7 @@
       </div>
       <div class="edu-card">
         <div>
-          <div class="edu-degree">Bachelor of Engineering</div>
+          <div class="edu-degree">Bachelor of Engineering in Electrical and Electronic Engineering</div>
           <div class="edu-uni">Visvesvaraya Technological University</div>
         </div>
         <div class="edu-year">2012</div>
@@ -521,12 +593,16 @@
           <div class="contact-value">+48 573 341 550</div>
         </div>
         <div class="contact-card">
+          <div class="contact-label">Work Authorization</div>
+          <div class="contact-value">Authorised to work in Poland · No sponsorship required</div>
+        </div>
+        <div class="contact-card">
           <div class="contact-label">GitHub</div>
-          <div class="contact-value"><a href="https://github.com/praveenvarghese" target="_blank">github.com/praveenvarghese</a></div>
+          <div class="contact-value"><a href="https://github.com/praveenvarghese" target="_blank" rel="noopener">github.com/praveenvarghese</a></div>
         </div>
         <div class="contact-card">
           <div class="contact-label">LinkedIn</div>
-          <div class="contact-value"><a href="https://www.linkedin.com/in/praveen-varghese-54518945" target="_blank">linkedin.com/in/praveen-varghese</a></div>
+          <div class="contact-value"><a href="https://www.linkedin.com/in/praveen-varghese-54518945" target="_blank" rel="noopener">linkedin.com/in/praveen-varghese-54518945</a></div>
         </div>
       </div>
     </section>
@@ -534,7 +610,7 @@
   </div>
 
   <footer>
-    <p>Praveen Varghese &nbsp;·&nbsp; Krakow, Poland &nbsp;·&nbsp; 2025</p>
+    <p>Praveen Varghese &nbsp;·&nbsp; Krakow, Poland &nbsp;·&nbsp; 2026</p>
   </footer>
 
 </body>
