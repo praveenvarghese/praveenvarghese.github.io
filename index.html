@@ -176,14 +176,13 @@
     /* SKILLS */
     .skills-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
     .skill-card { grid-column: span 2; }
-    .skill-card:nth-child(2), .skill-card:nth-child(3) { grid-column: span 3; }
+    .skill-card:nth-child(-n+4) { grid-column: span 3; }
     .skill-card {
       background: var(--surface); border: 1px solid var(--border);
       border-radius: var(--radius-sm); padding: 16px;
       box-shadow: var(--shadow-sm); transition: box-shadow 0.2s;
     }
     .skill-card:hover { box-shadow: var(--shadow-md); }
-    .skill-card.wide { grid-column: 1 / -1; }
     .skill-title {
       font-size: 11px; font-weight: 600; text-transform: uppercase;
       letter-spacing: 1px; color: var(--accent); margin-bottom: 10px;
@@ -254,7 +253,7 @@
       .highlights-grid, .skills-grid, .contact-grid, .cert-list {
         grid-template-columns: 1fr !important; gap: 6pt !important;
       }
-      .highlight-card.full, .skill-card.wide { grid-column: auto !important; }
+      .highlight-card.full { grid-column: auto !important; }
       .exp-card, .highlight-card, .skill-card, .edu-card, .contact-card {
         box-shadow: none !important; border: 1px solid #ddd !important; background: #fff !important;
         padding: 8pt 10pt !important; break-inside: avoid;
@@ -276,7 +275,7 @@
       .highlight-card.full { grid-column: span 1; }
       .skills-grid { grid-template-columns: 1fr 1fr; }
       .skills-grid .skill-card { grid-column: span 1; }
-      .skills-grid .skill-card.wide { grid-column: 1 / -1; }
+      .skills-grid .skill-card:last-child { grid-column: 1 / -1; }
       .contact-grid, .cert-list { grid-template-columns: 1fr; }
       .exp-card { padding: 24px 20px; }
     }
@@ -418,7 +417,7 @@
         </div>
         <div class="highlight-card">
           <div class="highlight-dot"></div>
-          <div class="highlight-text">Built AI test generation tools that cut manual test creation effort by <strong>70%</strong>, and introduced AI across the team's software development lifecycle</div>
+          <div class="highlight-text">Built AI-powered test generation tools that reduced manual test creation effort by <strong>70%</strong>, and introduced AI-assisted workflows across the software development lifecycle</div>
         </div>
         <div class="highlight-card">
           <div class="highlight-dot"></div>
@@ -455,7 +454,7 @@
             <li>Developed agent tools, instructions and validation rules to detect and correct invalid changes before they are applied</li>
             <li>Optimised agent performance through execution tracing, context management and elimination of redundant LLM calls</li>
             <li>Evaluate multi-step agent workflows for accuracy, reliability and unexpected behaviour</li>
-            <li>Contribute to architecture decisions on safe AI agent interaction with live applications</li>
+            <li>Contribute to architecture decisions on how AI agents safely interact with live applications</li>
           </ul>
         </div>
 
@@ -465,17 +464,18 @@
             <li>Designed and implemented the team's AI-assisted software development lifecycle (SDLC) using Claude Code, covering ticket analysis, test scenarios, development, code review, automated testing and documentation</li>
             <li>Built specialised AI agents and reusable skills aligned with engineering standards, with human approval at key stages</li>
             <li>Introduced AI-supported shift-left testing, agreeing test scenarios with developers and product owners before implementation</li>
-            <li>Define test strategy and assess product risks across releases</li>
+            <li>Own the quality engineering strategy and assess product risks across releases</li>
           </ul>
         </div>
 
         <div class="exp-subsection">
           <div class="exp-subtitle">Test Automation &amp; Architecture</div>
           <ul class="exp-list">
-            <li>Architected the Playwright framework with reusable page objects, parallel execution and CI/CD integration</li>
+            <li>Architected the Playwright framework using the Page Object Model, custom reporting and GitLab CI integration</li>
             <li>Built visual regression testing to detect unintended UI changes against saved screenshot baselines</li>
-            <li>Improved CI/CD reliability by identifying flaky tests masked by retries, stabilising parallel execution and enhancing failure reporting</li>
-            <li>Built AI tools for Playwright test generation and Selenium migration using LangGraph, AutoGen and Model Context Protocol (MCP)</li>
+            <li>Improved parallel test execution and CI/CD reliability by identifying flaky tests masked by retries</li>
+            <li>Built multi-agent workflows to generate Playwright tests, page objects and selectors from requirements, alongside AI tools for Selenium-to-Playwright migration</li>
+            <li>Developed semantic test search using Azure AI Search and embeddings to find similar test cases</li>
           </ul>
         </div>
 
@@ -510,18 +510,27 @@
         <div class="section-line"></div>
       </div>
       <div class="skills-grid">
-        <div class="skill-card wide">
+        <div class="skill-card">
           <div class="skill-title">AI Engineering</div>
           <div class="skill-tags">
             <span class="skill-tag primary">AI Agent Development</span>
+            <span class="skill-tag primary">Multi-Agent Systems</span>
             <span class="skill-tag primary">LLM Evaluation</span>
             <span class="skill-tag primary">Agent Reliability</span>
             <span class="skill-tag">Prompt &amp; Context Engineering</span>
-            <span class="skill-tag">Claude Code</span>
-            <span class="skill-tag">MCP</span>
+            <span class="skill-tag">Vector Search</span>
+            <span class="skill-tag">Embeddings</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-title">AI Frameworks &amp; Platforms</div>
+          <div class="skill-tags">
+            <span class="skill-tag">Azure OpenAI</span>
+            <span class="skill-tag">Azure AI Search</span>
+            <span class="skill-tag primary">Claude Code</span>
             <span class="skill-tag">LangGraph</span>
             <span class="skill-tag">AutoGen</span>
-            <span class="skill-tag">Azure OpenAI</span>
+            <span class="skill-tag">Model Context Protocol (MCP)</span>
           </div>
         </div>
         <div class="skill-card">
@@ -533,7 +542,6 @@
             <span class="skill-tag">Cypress</span>
             <span class="skill-tag">Appium</span>
             <span class="skill-tag">Automation Framework Design</span>
-            <span class="skill-tag">Page Object Model</span>
             <span class="skill-tag">Visual Regression Testing</span>
           </div>
         </div>
