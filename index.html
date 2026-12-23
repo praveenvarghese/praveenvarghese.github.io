@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="QA Lead with 13+ years of experience in quality engineering, building and testing AI-powered applications, leading a distributed team of 10 and architecting test automation at scale." />
+  <meta name="author" content="Praveen Varghese" />
+  <title>Praveen Varghese – QA Lead CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Serif+Display&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f7f6f3;
+      --surface: #ffffff;
+      --navy: #0f1f3d;
+      --navy-mid: #1e3a5f;
+      --accent: #0d9488;
+      --accent-light: #e6f7f6;
+      --accent-mid: #99d6d1;
+      --text: #1a2332;
+      --text-mid: #4a5568;
+      --text-muted: #8896a7;
+      --border: #e8e8e4;
+      --shadow-sm: 0 1px 4px rgba(15,31,61,0.06), 0 2px 12px rgba(15,31,61,0.04);
+      --shadow-md: 0 4px 16px rgba(15,31,61,0.08), 0 1px 4px rgba(15,31,61,0.04);
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+
+    .print-only { display: none; }
+    .nowrap { white-space: nowrap; }
+
+    /* TOPBAR */
+    .topbar {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(247,246,243,0.93);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 40px;
+      height: 56px;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .topbar-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: 17px; color: var(--navy); letter-spacing: -0.3px;
+    }
+    .topbar-right { display: flex; align-items: center; gap: 24px; }
+    .topbar-links { display: flex; gap: 20px; }
+    .topbar-links a {
+      font-size: 13px; font-weight: 500; color: var(--text-mid);
+      text-decoration: none; transition: color 0.2s;
+    }
+    .topbar-links a:hover { color: var(--accent); }
+    .btn-download {
+      background: var(--accent); color: white; border: none;
+      padding: 8px 18px; border-radius: 6px;
+      font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 500;
+      cursor: pointer; transition: background 0.2s, transform 0.15s;
+      text-decoration: none; white-space: nowrap;
+    }
+    .btn-download:hover { background: #0b7a70; transform: translateY(-1px); }
+
+    /* LAYOUT */
+    .container { max-width: 860px; margin: 0 auto; padding: 0 32px; }
+
+    /* HERO */
+    .hero { padding: 44px 0 32px; }
+    .hero h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(38px, 5vw, 54px);
+      color: var(--navy); line-height: 1.1;
+      letter-spacing: -1px; margin-bottom: 10px;
+    }
+    .hero-title {
+      font-size: 15px; font-weight: 500; color: var(--accent);
+      margin-bottom: 14px; letter-spacing: 0.2px;
+    }
+    .hero-desc {
+      font-size: 17px; color: var(--text-mid);
+      line-height: 1.6; max-width: 720px;
+    }
+
+    .hero-location { font-size: 14px; font-weight: 500; color: var(--navy); margin-top: 16px; }
+    .hero-links { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-top: 6px; }
+    .hero-links a { font-size: 14px; font-weight: 500; color: var(--accent); text-decoration: none; }
+    .hero-links a:hover { text-decoration: underline; }
+
+    /* SECTION */
+    .section { padding: 26px 0; }
+    .section-header {
+      display: flex; align-items: baseline; gap: 14px; margin-bottom: 18px;
+    }
+    .section-label {
+      font-family: 'DM Serif Display', serif;
+      font-size: 22px; color: var(--navy); letter-spacing: -0.4px;
+      white-space: nowrap;
+    }
+    .section-line { flex: 1; height: 1px; background: var(--border); }
+
+    /* HIGHLIGHTS */
+    .highlights-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .highlight-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex; gap: 14px; align-items: flex-start;
+      transition: box-shadow 0.2s, transform 0.2s;
+    }
+    .highlight-card:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+    .highlight-card.full { grid-column: span 2; }
+    .highlight-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--accent); margin-top: 6px; flex-shrink: 0;
+    }
+    .highlight-text { font-size: 16px; color: var(--text-mid); line-height: 1.6; }
+    .highlight-text strong { color: var(--navy); font-weight: 600; }
+
+    /* EXPERIENCE */
+    .exp-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 24px 26px;
+      box-shadow: var(--shadow-sm); margin-bottom: 14px;
+    }
+    .exp-header {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      margin-bottom: 10px; flex-wrap: wrap; gap: 8px;
+    }
+    .exp-company {
+      font-family: 'DM Serif Display', serif;
+      font-size: 19px; color: var(--navy); letter-spacing: -0.3px;
+    }
+    .exp-period {
+      background: var(--accent-light); color: var(--accent);
+      border: 1px solid var(--accent-mid);
+      padding: 3px 10px; border-radius: 100px;
+      font-size: 12px; font-weight: 500;
+    }
+    .exp-role { font-size: 14px; font-weight: 600; color: var(--accent); margin-bottom: 4px; }
+    .exp-roles { display: flex; flex-direction: column; gap: 3px; margin-bottom: 18px; }
+    .exp-role-row {
+      display: flex; justify-content: space-between; gap: 12px;
+      font-size: 14px; color: var(--text-mid);
+    }
+    .exp-role-row .role-name { font-weight: 600; }
+    .exp-role-row.current .role-name { color: var(--accent); }
+    .exp-role-row .role-years { color: var(--text-mid); font-size: 14px; white-space: nowrap; }
+    .exp-context { font-size: 13px; color: var(--text-muted); font-style: italic; margin-bottom: 16px; }
+    .exp-subsection { margin-bottom: 24px; }
+    .exp-subsection:last-child { margin-bottom: 0; }
+    .exp-subtitle {
+      font-size: 17px; font-weight: 600; color: var(--navy-mid); margin-bottom: 8px;
+      display: flex; align-items: center; gap: 10px;
+    }
+    .exp-subtitle::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+    .exp-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+    .exp-list li {
+      font-size: 16px; color: var(--text-mid); line-height: 1.55;
+      padding-left: 16px; position: relative;
+    }
+    .exp-list li::before {
+      content: ''; position: absolute; left: 0; top: 10px;
+      width: 5px; height: 5px; border-radius: 50%; background: var(--accent-mid);
+    }
+    .exp-list li strong { color: var(--navy); font-weight: 600; }
+
+    /* SKILLS */
+    .skills-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+    .skill-card { grid-column: span 2; }
+    .skill-card:nth-child(2), .skill-card:nth-child(3) { grid-column: span 3; }
+    .skill-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 16px;
+      box-shadow: var(--shadow-sm); transition: box-shadow 0.2s;
+    }
+    .skill-card:hover { box-shadow: var(--shadow-md); }
+    .skill-card.wide { grid-column: 1 / -1; }
+    .skill-title {
+      font-size: 11px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 1px; color: var(--accent); margin-bottom: 10px;
+    }
+    .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .skill-tag {
+      background: var(--bg); border: 1px solid var(--border);
+      color: var(--text-mid); padding: 3px 10px;
+      border-radius: 100px; font-size: 12px; font-weight: 500;
+    }
+    .skill-tag.primary {
+      background: var(--accent-light); border-color: var(--accent-mid); color: var(--accent);
+    }
+
+    /* CERTIFICATIONS & EDUCATION */
+    .cert-list { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .edu-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 14px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px;
+    }
+    .edu-degree { font-size: 15px; font-weight: 600; color: var(--navy); }
+    .edu-uni { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+    .edu-year {
+      font-size: 13px; color: var(--accent); font-weight: 500;
+      background: var(--accent-light); border: 1px solid var(--accent-mid);
+      padding: 3px 10px; border-radius: 100px;
+    }
+
+    /* CONTACT */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .contact-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 12px 16px; box-shadow: var(--shadow-sm);
+    }
+    .contact-label {
+      font-size: 11px; font-weight: 600; text-transform: uppercase;
+      letter-spacing: 1px; color: var(--text-muted); margin-bottom: 6px;
+    }
+    .contact-value { font-size: 14px; color: var(--navy); font-weight: 500; }
+    .contact-value a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    .contact-value a:hover { text-decoration: underline; }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border); padding: 24px 32px;
+      text-align: center; font-size: 12px; color: var(--text-muted);
+    }
+
+    /* PRINT — single column so applicant tracking systems parse the PDF in reading order */
+    @media print {
+      @page { size: A4; margin: 15mm; }
+      .topbar, footer { display: none !important; }
+      .print-only { display: block; }
+      body { background: #fff !important; font-size: 10pt !important; }
+      .container { padding: 0 !important; max-width: none !important; }
+      .hero { padding: 0 0 12pt; }
+      .hero h1 { font-size: 22pt !important; }
+      .hero-desc { max-width: none; }
+      .summary-label {
+        font-size: 9pt; font-weight: 600; text-transform: uppercase;
+        letter-spacing: 1px; color: #333; margin-bottom: 4pt;
+      }
+      .section { padding: 12pt 0; }
+      .section-header { margin-bottom: 10pt; }
+      .highlights-grid, .skills-grid, .contact-grid, .cert-list {
+        grid-template-columns: 1fr !important; gap: 6pt !important;
+      }
+      .highlight-card.full, .skill-card.wide { grid-column: auto !important; }
+      .exp-card, .highlight-card, .skill-card, .edu-card, .contact-card {
+        box-shadow: none !important; border: 1px solid #ddd !important; background: #fff !important;
+        padding: 8pt 10pt !important; break-inside: avoid;
+      }
+      .exp-card { break-inside: auto; }
+      .highlight-card:hover, .skill-card:hover { transform: none !important; }
+      .skill-tag.primary { background: #f2f2f2 !important; color: #222 !important; border-color: #ccc !important; }
+      .exp-period, .edu-year { background: #eee !important; color: #333 !important; border-color: #ccc !important; }
+      a { color: #000 !important; }
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .topbar { padding: 0 20px; }
+      .topbar-links { display: none; }
+      .container { padding: 0 20px; }
+      .hero { padding: 32px 0 24px; }
+      .highlights-grid { grid-template-columns: 1fr; }
+      .highlight-card.full { grid-column: span 1; }
+      .skills-grid { grid-template-columns: 1fr 1fr; }
+      .skills-grid .skill-card { grid-column: span 1; }
+      .skills-grid .skill-card.wide { grid-column: 1 / -1; }
+      .contact-grid, .cert-list { grid-template-columns: 1fr; }
+      .exp-card { padding: 24px 20px; }
+    }
+    @media (max-width: 480px) {
+      .skills-grid { grid-template-columns: 1fr; }
+      .exp-role-row { flex-direction: column; gap: 0; }
+    }
+
+    /* PRINT — plain, linear text for applicant tracking systems */
+    @media print {
+      .hero h1, .section-label, .exp-company { letter-spacing: 0 !important; }
+      .print-contact span { white-space: nowrap; }
+      .print-contact { font-size: 9.5pt; color: #222; line-height: 1.5; margin: -4pt 0 10pt; }
+      #contact { display: none !important; }
+      .section { padding: 8pt 0 !important; }
+      .section-header { margin-bottom: 6pt !important; }
+      .section-label { font-size: 13pt !important; }
+      .highlights-grid, .skills-grid, .cert-list { gap: 3pt !important; }
+      .exp-card, .highlight-card, .skill-card, .edu-card {
+        border: none !important; padding: 0 !important; border-radius: 0 !important; display: block !important;
+      }
+      .exp-card { margin-bottom: 8pt !important; }
+      .highlight-dot { display: none !important; }
+      .highlight-text::before { content: "• "; color: #555; }
+      .exp-list { gap: 3pt !important; }
+      .exp-list li { position: static !important; padding-left: 0 !important; }
+      .exp-list li::before {
+        content: "• " !important; position: static !important; display: inline !important;
+        width: auto !important; height: auto !important; background: none !important; color: #555;
+      }
+      .exp-subtitle { margin-bottom: 3pt !important; }
+      .exp-subtitle::after { display: none !important; }
+      .skills-grid { display: block !important; }
+      .skill-card { margin-bottom: 2pt; }
+      .skill-title {
+        display: inline !important; font-size: 9.5pt !important; text-transform: none !important;
+        letter-spacing: 0 !important; color: #0f1f3d !important;
+      }
+      .skill-title::after { content: ": "; }
+      .skill-tags { display: inline !important; }
+      .skill-tag {
+        display: inline !important; border: none !important; background: none !important;
+        padding: 0 !important; font-size: 9.5pt !important; color: #222 !important;
+      }
+      .skill-tag:not(:last-child)::after { content: ", "; }
+      .edu-card { display: flex !important; }
+      .edu-year { border: none !important; background: none !important; padding: 0 !important; }
+      .exp-period { border: none !important; background: none !important; padding: 0 !important; }
+
+      .skill-tag.primary { background: none !important; }
+
+      /* Two-page fit: larger type, one rule per section, hanging bullets */
+      @page { size: A4; margin: 13mm 16mm; }
+      body { font-size: 10.5pt !important; line-height: 1.42 !important; }
+      .hero { padding: 0 0 4pt !important; }
+      .hero h1 { margin-bottom: 3pt; }
+      .hero-title { font-size: 11pt; margin-bottom: 9pt; }
+      .hero-desc, .highlight-text, .exp-list li { font-size: 10.5pt !important; line-height: 1.42 !important; color: #222; }
+      .print-contact { margin: 0 0 9pt; }
+      .section { padding: 8pt 0 !important; }
+      .section-header { margin-bottom: 5pt !important; break-after: avoid; }
+      .highlights-grid { gap: 3.5pt !important; }
+      .highlight-text, .exp-list li { padding-left: 9pt !important; text-indent: -9pt; }
+      .highlight-text::before, .exp-list li::before { margin-right: 2pt; }
+      .exp-header { margin-bottom: 3pt; }
+      .exp-company { font-size: 12.5pt; }
+      .exp-roles { gap: 1pt; margin-bottom: 9pt; }
+      .exp-role-row, .exp-role, .exp-role-row .role-years { font-size: 10.5pt; }
+      .exp-role-row .role-years { color: #444; }
+      .exp-role { margin-bottom: 4pt; }
+      .exp-card > .exp-list { margin-top: 0 !important; }
+      .exp-subsection { margin-bottom: 10pt; break-inside: avoid; }
+      .exp-subtitle { font-size: 11pt; break-after: avoid; }
+      .exp-list li { break-inside: avoid; }
+      .exp-list { gap: 3pt !important; }
+      .skill-card { margin-bottom: 4pt !important; }
+      .skill-title, .skill-tag { font-size: 10.5pt !important; }
+      .edu-degree { font-size: 10.5pt; }
+      .edu-uni { font-size: 9.5pt; color: #444; }
+      .hero-links, .hero-location { display: none; }
+      .exp-card + .exp-card { margin-top: 14pt; }
+
+      /* Dates sit beside their titles so text extraction keeps each pair together */
+      .exp-role-row, .exp-header { display: block !important; }
+      .exp-company, .exp-period { display: inline !important; }
+      .exp-period { font-size: 10.5pt; }
+      .exp-period::before, .role-years::before { content: " | "; color: #888; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="topbar">
+    <div class="topbar-name">Praveen Varghese</div>
+    <div class="topbar-right">
+      <div class="topbar-links">
+        <a href="#achievements">Achievements</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="btn-download" href="Praveen-Varghese-CV.pdf" download>↓ Download PDF</a>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <section class="hero">
+      <h1>Praveen Varghese</h1>
+      <div class="hero-title">QA Lead | Quality Engineering, AI Agent Development &amp; Test Automation Architecture</div>
+      <div class="print-contact print-only">
+        <span>Krakow, Poland</span> | <span>Authorised to work in Poland</span> | <span>No sponsorship required</span><br />
+        <span>praveenvarghese.22@gmail.com</span> | <span>+48 573 341 550</span><br />
+        <span>LinkedIn: <a href="https://www.linkedin.com/in/praveen-varghese-54518945">linkedin.com/in/praveen-varghese-54518945</a></span> | <span>GitHub: <a href="https://github.com/praveenvarghese">github.com/praveenvarghese</a></span>
+      </div>
+      <div class="summary-label print-only">Professional Summary</div>
+      <p class="hero-desc">
+        Hands-on QA Lead with 13+ years of experience in quality engineering, now building and testing
+        <span class="nowrap">AI-powered</span> applications. I lead a distributed QA team of 10, develop AI agent features, and
+        architect test automation at scale. My current focus is making AI agents reliable enough to release.
+      </p>
+      <p class="hero-location">Krakow, Poland &nbsp;·&nbsp; Authorised to work in Poland &nbsp;·&nbsp; No sponsorship required</p>
+      <div class="hero-links">
+        <a href="mailto:praveenvarghese.22@gmail.com">praveenvarghese.22@gmail.com</a>
+        <a href="https://www.linkedin.com/in/praveen-varghese-54518945" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/praveenvarghese" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+    <section class="section" id="achievements">
+      <div class="section-header">
+        <div class="section-label">Key Achievements</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-dot"></div>
+          <div class="highlight-text">Built an AI agent that generates web applications from designs, cutting generation time by approximately <strong>60%</strong> on a benchmark application</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-dot"></div>
+          <div class="highlight-text">Built AI test generation tools that cut manual test creation effort by <strong>70%</strong>, and introduced AI across the team's software development lifecycle</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-dot"></div>
+          <div class="highlight-text">Reduced production defects by <strong>30%</strong> through shift-left testing</div>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-dot"></div>
+          <div class="highlight-text">Helped build a suite of <strong>2,400+</strong> end-to-end tests and led its migration from WebdriverIO to Playwright</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="section-header">
+        <div class="section-label">Professional Experience</div>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div class="exp-company">Devon Software Services / AIMMS</div>
+          <div class="exp-period">2017 – Present</div>
+        </div>
+        <div class="exp-roles">
+          <div class="exp-role-row current"><span class="role-name">Lead QA Engineer</span><span class="role-years">2022 – Present</span></div>
+          <div class="exp-role-row"><span class="role-name">Senior QA Engineer</span><span class="role-years">2019 – 2022</span></div>
+          <div class="exp-role-row"><span class="role-name">QA Engineer</span><span class="role-years">2017 – 2019</span></div>
+        </div>
+
+        <div class="exp-subsection">
+          <div class="exp-subtitle">AI Agent Development &amp; Reliability</div>
+          <ul class="exp-list">
+            <li>Built a TypeScript AI agent for a commercial product that plans pages, configures components and connects business data to generate web applications from designs</li>
+            <li>Developed agent tools, instructions and validation rules to detect and correct invalid changes before they are applied</li>
+            <li>Optimised agent performance through execution tracing, context management and elimination of redundant LLM calls</li>
+            <li>Evaluate multi-step agent workflows for accuracy, reliability and unexpected behaviour</li>
+            <li>Contribute to architecture decisions on safe AI agent interaction with live applications</li>
+          </ul>
+        </div>
+
+        <div class="exp-subsection">
+          <div class="exp-subtitle">AI in the SDLC &amp; Quality Strategy</div>
+          <ul class="exp-list">
+            <li>Designed and implemented the team's AI-assisted software development lifecycle (SDLC) using Claude Code, covering ticket analysis, test scenarios, development, code review, automated testing and documentation</li>
+            <li>Built specialised AI agents and reusable skills aligned with engineering standards, with human approval at key stages</li>
+            <li>Introduced AI-supported shift-left testing, agreeing test scenarios with developers and product owners before implementation</li>
+            <li>Define test strategy and assess product risks across releases</li>
+          </ul>
+        </div>
+
+        <div class="exp-subsection">
+          <div class="exp-subtitle">Test Automation &amp; Architecture</div>
+          <ul class="exp-list">
+            <li>Architected the Playwright framework with reusable page objects, parallel execution and CI/CD integration</li>
+            <li>Built visual regression testing to detect unintended UI changes against saved screenshot baselines</li>
+            <li>Improved CI/CD reliability by identifying flaky tests masked by retries, stabilising parallel execution and enhancing failure reporting</li>
+            <li>Built AI tools for Playwright test generation and Selenium migration using LangGraph, AutoGen and Model Context Protocol (MCP)</li>
+          </ul>
+        </div>
+
+        <div class="exp-subsection">
+          <div class="exp-subtitle">Technical Leadership &amp; Mentoring</div>
+          <ul class="exp-list">
+            <li>Lead a distributed QA team across Europe and India, overseeing hiring, onboarding, coaching and career development</li>
+            <li>Partner with product owners, developers and management on release readiness, quality risks and priorities</li>
+            <li>Drive AI and automation adoption through Playwright and Claude Code workshops and internal engineering guidelines</li>
+            <li>Serve as Scrum Master, facilitating agile ceremonies</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-header">
+          <div class="exp-company">Infosys Limited | Client: Apple</div>
+          <div class="exp-period">2013 – 2017</div>
+        </div>
+        <div class="exp-role">Test Analyst</div>
+        <ul class="exp-list" style="margin-top:12px;">
+          <li>Developed automated tests for Apple's internal web and mobile applications using Selenium, Java and Appium</li>
+          <li>Designed a hybrid automation framework with Jenkins CI integration</li>
+          <li>Introduced Behaviour-Driven Development (BDD) using Cucumber and Gherkin</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-header">
+        <div class="section-label">Technical Skills</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card wide">
+          <div class="skill-title">AI Engineering</div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">AI Agent Development</span>
+            <span class="skill-tag primary">LLM Evaluation</span>
+            <span class="skill-tag primary">Agent Reliability</span>
+            <span class="skill-tag">Prompt &amp; Context Engineering</span>
+            <span class="skill-tag">Claude Code</span>
+            <span class="skill-tag">MCP</span>
+            <span class="skill-tag">LangGraph</span>
+            <span class="skill-tag">AutoGen</span>
+            <span class="skill-tag">Azure OpenAI</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-title">Test Automation</div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Playwright</span>
+            <span class="skill-tag">Selenium</span>
+            <span class="skill-tag">WebdriverIO</span>
+            <span class="skill-tag">Cypress</span>
+            <span class="skill-tag">Appium</span>
+            <span class="skill-tag">Automation Framework Design</span>
+            <span class="skill-tag">Page Object Model</span>
+            <span class="skill-tag">Visual Regression Testing</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-title">Quality Engineering</div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Test Strategy</span>
+            <span class="skill-tag primary">Shift-Left Testing</span>
+            <span class="skill-tag">API Testing</span>
+            <span class="skill-tag">Performance Testing (JMeter)</span>
+            <span class="skill-tag">Exploratory Testing</span>
+            <span class="skill-tag">BDD (Cucumber)</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-title">Programming</div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">TypeScript</span>
+            <span class="skill-tag primary">JavaScript</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">Python (Basic)</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-title">DevOps &amp; CI/CD</div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">GitLab CI/CD</span>
+            <span class="skill-tag">Jenkins</span>
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Git</span>
+            <span class="skill-tag">Parallel Test Execution</span>
+          </div>
+        </div>
+        <div class="skill-card">
+          <div class="skill-title">Leadership</div>
+          <div class="skill-tags">
+            <span class="skill-tag primary">Team Leadership</span>
+            <span class="skill-tag">Hiring &amp; Coaching</span>
+            <span class="skill-tag">Stakeholder Management</span>
+            <span class="skill-tag">Agile/Scrum</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certifications">
+      <div class="section-header">
+        <div class="section-label">Certifications</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="cert-list">
+        <div class="edu-card"><div class="edu-degree">Professional Scrum Master (PSM)</div></div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-header">
+        <div class="section-label">Education</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="edu-card">
+        <div>
+          <div class="edu-degree">Bachelor of Engineering (B.E.) in Electrical and Electronic Engineering</div>
+          <div class="edu-uni">Visvesvaraya Technological University</div>
+        </div>
+        <div class="edu-year">2012</div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-header">
+        <div class="section-label">Contact</div>
+        <div class="section-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-label">Email</div>
+          <div class="contact-value"><a href="mailto:praveenvarghese.22@gmail.com">praveenvarghese.22@gmail.com</a></div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-label">Location</div>
+          <div class="contact-value">Krakow, Poland</div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-label">Phone</div>
+          <div class="contact-value">+48 573 341 550</div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-label">Work Authorisation</div>
+          <div class="contact-value">Authorised to work in Poland · No sponsorship required</div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-label">GitHub</div>
+          <div class="contact-value"><a href="https://github.com/praveenvarghese" target="_blank" rel="noopener">github.com/praveenvarghese</a></div>
+        </div>
+        <div class="contact-card">
+          <div class="contact-label">LinkedIn</div>
+          <div class="contact-value"><a href="https://www.linkedin.com/in/praveen-varghese-54518945" target="_blank" rel="noopener">linkedin.com/in/praveen-varghese-54518945</a></div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Praveen Varghese &nbsp;·&nbsp; Krakow, Poland &nbsp;·&nbsp; 2026</p>
+  </footer>
+
+</body>
+</html>
